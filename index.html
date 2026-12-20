@@ -12,10 +12,14 @@
   </style>
 </head>
 <body>
+  
   <script>
     window.document.addEventListener("DOMContentLoaded", (event)=>{
       const msg1 = "Version 0 is working";
       window.alert(msg1.toUpperCase());
+      const title = window.document.createElement("h1");
+      title.innerHTML = "This is the title".toUpperCase();
+      window.document.body.appendChild(title);
     });
   </script>
 </body>
